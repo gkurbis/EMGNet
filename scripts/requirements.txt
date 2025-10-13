@@ -1,0 +1,14 @@
+# Add your Python dependencies here
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+scipy
+jupyter
+h5py
+jupyter
+h5py
+dask[complete]
+zarr
+# Add any other packages your scripts require below
