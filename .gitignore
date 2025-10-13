@@ -1,3 +1,7 @@
 # Ignore all files in data/1_raw
-/data/*
+/data/1_raw/*
+/data/2_standardized/*
+/data/3_preprocessed/*
+/data/4_fully_processed/*
+/data/5_windowed/*
 /venv
